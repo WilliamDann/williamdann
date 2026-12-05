@@ -17,6 +17,8 @@ I'm also an active chess player in the Seattle Area.
 ![International Rating](https://img.shields.io/badge/dynamic/json?color=white&label=International&query=$.fide&url=https%3A%2F%2Fapi.chess.com%2Fpub%2Fplayer%2Ftakes_takes_takes%2Fstats&suffix=%20Elo)
 ![US Rating](https://img.shields.io/badge/US-1704%20Elo-white)
 
+Play my chess engine: [Ada Engine](https://williamdann.github.io/ada)
+
 #### 📫 Connect
 - **Website:** [williamdann.github.io](https://williamdann.github.io)
 - **LinkedIn:** [https://linkedin.com](https://linkedin.com/in/fpawn)
