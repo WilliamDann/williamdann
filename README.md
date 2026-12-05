@@ -6,7 +6,7 @@ I'm also an active chess player in the Seattle Area.
 
 #### 🛠️ Tech Stack
 - **Languages:** TypeScript, Go, Python
-- **Frontend & Backend:** React, Next.js, Node.js, PostgreSQL
+- **Frontend & Backend:** React, Next.js, Node.js, PostgreSQL, GCP
 - **Tools:** Linux, Neovim, Docker, Git
 
 #### ♟️ Chess
