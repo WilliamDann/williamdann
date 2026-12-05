@@ -10,10 +10,10 @@ I'm also an active chess player in the Seattle Area.
 - **Tools:** Linux, Neovim, Docker, Git
 
 #### ♟️ Chess
-![Peak Rapid](https://img.shields.io/badge/dynamic/json?color=white&label=Peak%20Rapid&query=$.chess_rapid.best.rating&url=https%3A%2F%2Fapi.chess.com%2Fpub%2Fplayer%2Ftakes_takes_takes%2Fstats&suffix=%20Elo)
-![Peak Blitz](https://img.shields.io/badge/dynamic/json?color=white&label=Peak%20Blitz&query=$.chess_blitz.best.rating&url=https%3A%2F%2Fapi.chess.com%2Fpub%2Fplayer%2Ftakes_takes_takes%2Fstats&suffix=%20Elo)
-![Peak Bullet](https://img.shields.io/badge/dynamic/json?color=white&label=Peak%20Bullet&query=$.chess_bullet.best.rating&url=https%3A%2F%2Fapi.chess.com%2Fpub%2Fplayer%2Ftakes_takes_takes%2Fstats&suffix=%20Elo)
-![FIDE](https://img.shields.io/badge/dynamic/json?color=white&label=FIDE&query=$.fide&url=https%3A%2F%2Fapi.chess.com%2Fpub%2Fplayer%2Ftakes_takes_takes%2Fstats&suffix=%20Elo)
+![Peak Rapid](https://img.shields.io/badge/dynamic/json?color=green&label=Peak%20Rapid&query=$.chess_rapid.best.rating&url=https%3A%2F%2Fapi.chess.com%2Fpub%2Fplayer%2Ftakes_takes_takes%2Fstats&suffix=%20Elo)
+![Peak Blitz](https://img.shields.io/badge/dynamic/json?color=green&label=Peak%20Blitz&query=$.chess_blitz.best.rating&url=https%3A%2F%2Fapi.chess.com%2Fpub%2Fplayer%2Ftakes_takes_takes%2Fstats&suffix=%20Elo)
+![Peak Bullet](https://img.shields.io/badge/dynamic/json?color=green&label=Peak%20Bullet&query=$.chess_bullet.best.rating&url=https%3A%2F%2Fapi.chess.com%2Fpub%2Fplayer%2Ftakes_takes_takes%2Fstats&suffix=%20Elo)
+![FIDE](https://img.shields.io/badge/dynamic/json?color=green&label=FIDE&query=$.fide&url=https%3A%2F%2Fapi.chess.com%2Fpub%2Fplayer%2Ftakes_takes_takes%2Fstats&suffix=%20Elo)
 ![USCF](https://img.shields.io/badge/USCF-1704%20Elo-white)
 
 #### 📫 Connect
