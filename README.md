@@ -5,7 +5,7 @@ I'm a software engineer focused on building high quality software. Currently, I'
 I'm also an active chess player in the Seattle Area.
 
 #### 🛠️ Tech Stack
-- **Languages:** TypeScript, Go, Python
+- **Languages:** TypeScript, Go, Python, Scala
 - **Frontend & Backend:** React, Next.js, Node.js, PostgreSQL, GCP
 - **Tools:** Linux, Neovim, Docker, Git
 
