@@ -11,9 +11,9 @@ I'm also an active chess player in the Seattle Area.
 
 #### ♟️ Chess
 
-![Rapid](https://img.shields.io/badge/dynamic/json?color=green&label=Peak%20Rapid&query=$.chess_rapid.best.rating&url=https%3A%2F%2Fapi.chess.com%2Fpub%2Fplayer%2Ftakes_takes_takes%2Fstats&suffix=%20Elo)
-![Blitz](https://img.shields.io/badge/dynamic/json?color=green&label=Peak%20Blitz&query=$.chess_blitz.best.rating&url=https%3A%2F%2Fapi.chess.com%2Fpub%2Fplayer%2Ftakes_takes_takes%2Fstats&suffix=%20Elo)
-![Bullet](https://img.shields.io/badge/dynamic/json?color=green&label=Peak%20Bullet&query=$.chess_bullet.best.rating&url=https%3A%2F%2Fapi.chess.com%2Fpub%2Fplayer%2Ftakes_takes_takes%2Fstats&suffix=%20Elo)
+![Rapid](https://img.shields.io/badge/dynamic/json?color=green&label=Rapid&query=$.chess_rapid.best.rating&url=https%3A%2F%2Fapi.chess.com%2Fpub%2Fplayer%2Ftakes_takes_takes%2Fstats&suffix=%20Elo)
+![Blitz](https://img.shields.io/badge/dynamic/json?color=green&label=Blitz&query=$.chess_blitz.best.rating&url=https%3A%2F%2Fapi.chess.com%2Fpub%2Fplayer%2Ftakes_takes_takes%2Fstats&suffix=%20Elo)
+![Bullet](https://img.shields.io/badge/dynamic/json?color=green&label=Bullet&query=$.chess_bullet.best.rating&url=https%3A%2F%2Fapi.chess.com%2Fpub%2Fplayer%2Ftakes_takes_takes%2Fstats&suffix=%20Elo)
 ![International Rating](https://img.shields.io/badge/dynamic/json?color=white&label=FIDE&query=$.fide&url=https%3A%2F%2Fapi.chess.com%2Fpub%2Fplayer%2Ftakes_takes_takes%2Fstats&suffix=%20Elo)
 ![US Rating](https://img.shields.io/badge/USCF-1704%20Elo-white)
 
