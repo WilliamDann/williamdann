@@ -14,7 +14,7 @@ I'm also an active chess player in the Seattle Area.
 ![Peak Blitz](https://img.shields.io/badge/dynamic/json?color=white&label=Peak%20Blitz&query=$.chess_blitz.best.rating&url=https%3A%2F%2Fapi.chess.com%2Fpub%2Fplayer%2Ftakes_takes_takes%2Fstats&suffix=%20Elo)
 ![Peak Bullet](https://img.shields.io/badge/dynamic/json?color=white&label=Peak%20Bullet&query=$.chess_bullet.best.rating&url=https%3A%2F%2Fapi.chess.com%2Fpub%2Fplayer%2Ftakes_takes_takes%2Fstats&suffix=%20Elo)
 ![FIDE](https://img.shields.io/badge/dynamic/json?color=white&label=FIDE&query=$.fide&url=https%3A%2F%2Fapi.chess.com%2Fpub%2Fplayer%2Ftakes_takes_takes%2Fstats&suffix=%20Elo)
-![USCF](https://img.shields.io/badge/USCF%20ID%2017032444-1704%20Elo-white)
+![USCF](https://img.shields.io/badge/USCF-1704%20Elo-white)
 
 #### 📫 Connect
 - **Website:** [williamdann.github.io](https://williamdann.github.io)
