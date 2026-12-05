@@ -21,5 +21,5 @@ Play my chess engine: [Ada Engine](https://williamdann.github.io/ada)
 
 #### 📫 Connect
 - **Website:** [williamdann.github.io](https://williamdann.github.io)
-- **LinkedIn:** [https://linkedin.com](https://linkedin.com/in/fpawn)
+- **LinkedIn:** [https://linkedin.com/in/fpawn](https://linkedin.com/in/fpawn)
 
