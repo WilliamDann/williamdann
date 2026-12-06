@@ -2,7 +2,7 @@
 
 I'm a software engineer focused on building high quality software. Currently, I'm building an LMS system for [Grand Knights Chess Academy](https://grandknightschess.com/) and tinkering with rust.
 
-I'm also an active chess player in the Seattle Area.
+I'm also an active chess player and coach in the Seattle Area.
 
 #### 🛠️ Tech Stack
 - **Languages:** TypeScript, Go, Python, Scala
