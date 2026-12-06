@@ -19,7 +19,7 @@ I'm also an active chess player in the Seattle Area.
 
 Play my chess engine: [Ada Engine](https://williamdann.github.io/ada)
 
-Check out some of my games here [My games](https://williamdann.github.io/analysis)
+Check out some of my games here: [My games](https://williamdann.github.io/analysis)
 
 #### 📫 Connect
 - **Website:** [williamdann.github.io](https://williamdann.github.io)
