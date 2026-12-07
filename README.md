@@ -12,7 +12,7 @@ I'm also an active chess player and coach in the Seattle Area.
 #### 🚀 Projects
 - **[Chessboard](https://github.com/WilliamDann/chessboard)**: Reusable React chessboard components built with TypeScript, chessops, and Chessground. [See it in action here!](https://williamdann.github.io/analysis)
 - **[Ada Engine](https://github.com/WilliamDann/AdaEngine)**: Chess engine written from scratch in Go, featuring parallel search and a terminal interface. [Play AdaEngine here!](https://williamdann.github.io/ada)
-- **[Chess Arena](https://github.com/WilliamDann/chess-arena)**: Multiplayer chess with live games, a lobby, and spectating. Built with Go, React, TypeScript, PostgreSQL, and WebSockets.
+- **[Chess Arena](https://github.com/WilliamDann/chess-arena)**: Chess server build in golang using WebSockets and Postgres LISTEN/NOTIFY.
 - **[Cloud Move API](https://github.com/WilliamDann/cloud-move-api)**: Go API on Google Cloud Run that routes chess-analysis requests to engine services.
 
 #### ♟️ Chess
