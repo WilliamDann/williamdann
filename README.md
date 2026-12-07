@@ -4,16 +4,16 @@ I'm a software engineer focused on building high quality software. Currently, I'
 
 I'm also an active chess player and coach in the Seattle Area.
 
+#### 🛠️ Tech Stack
+**Languages:** TypeScript, JavaScript, Go, Python, Scala, SQL  
+**Development Stack:** React, Next.js, Node.js, Vite, Tailwind CSS, PostgreSQL, Supabase, REST APIs, WebSockets, Electron, Playwright  
+**Cloud & Tools:** GCP, Docker, Docker Compose, Linux, Neovim, Git
+
 #### 🚀 Projects
 - **[Chessboard](https://github.com/WilliamDann/chessboard)**: Reusable React chessboard components built with TypeScript, chessops, and Chessground. [See it in action here!](https://williamdann.github.io/analysis)
 - **[Ada Engine](https://github.com/WilliamDann/AdaEngine)**: Chess engine written from scratch in Go, featuring parallel search and a terminal interface. [Play AdaEngine here!](https://williamdann.github.io/ada)
 - **[Chess Arena](https://github.com/WilliamDann/chess-arena)**: Multiplayer chess with live games, a lobby, and spectating. Built with Go, React, TypeScript, PostgreSQL, and WebSockets.
 - **[Cloud Move API](https://github.com/WilliamDann/cloud-move-api)**: Go API on Google Cloud Run that routes chess-analysis requests to engine services.
-
-#### 🛠️ Tech Stack
-**Languages:** TypeScript, JavaScript, Go, Python, Scala, SQL  
-**Development Stack:** React, Next.js, Node.js, Vite, Tailwind CSS, PostgreSQL, Supabase, REST APIs, WebSockets, Electron, Playwright  
-**Cloud & Tools:** GCP, Docker, Docker Compose, Linux, Neovim, Git
 
 #### ♟️ Chess
 
