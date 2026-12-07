@@ -30,7 +30,7 @@ I'm also an active chess player and coach in the Seattle area.
 
 [My chess games](https://williamdann.github.io/analysis)
 
-## 📫 Connect
+#### 📫 Connect
 
 - [Website](https://williamdann.github.io)
 - [LinkedIn](https://linkedin.com/in/fpawn)
