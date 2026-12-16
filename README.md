@@ -13,12 +13,10 @@ I'm also an active chess player and coach in the Seattle area.
 
 #### 🛠️ Tech
 
-- **Languages:** TypeScript, JavaScript, Go, Python, Scala, SQL
-- **Frontend:** React, Next.js, Vite, Tailwind CSS, Electron
-- **Backend & APIs:** Node.js, REST APIs, WebSockets
-- **Data:** PostgreSQL, Supabase
-- **Cloud & tools:** GCP, Docker, Docker Compose, Linux, Git
-- **Testing:** Playwright
+- **Programming Languages**: TypeScript, Go, Java, Python, SQL, Scala (familiar).
+- **Frontend**: React, Storybook, Playwright, Vitest, Component Library Design.
+- **Backend**: REST APIs, WebSockets, Event-Driven Systems, CloudRun, Serverless Architecture, Postgres.
+- **Tools/Practices**: Docker, Sentry, Git, Root-Cause Analysis, Performance Optimization, Claude Code, OpenCode
 
 #### ♟️ Chess
 
